@@ -1,0 +1,28 @@
+# generate 
+*.log
+*.tmp
+# node modules
+node_modules/
+# build output
+dist/
+build/
+# environment variables
+.env
+# IDE specific files
+.vscode/
+.idea/
+# OS generated files
+.DS_Store
+Thumbs.db
+# coverage reports
+coverage/
+# lock files
+package-lock.json
+yarn.lock
+# test results
+test-results/
+# debug files
+debug.log
+# other
+*.bak
+*.swp
